@@ -36,3 +36,6 @@ This project focuses on reliable financial modeling and clear, executive-ready r
 - Open the Power BI file, verify data source connections, and refresh to populate the model.
 - Review the Executive Overview, then drill to P&L, and use Variance Analysis to pinpoint drivers.
 - Adjust slicers for time, entity, and scenario to benchmark performance and validate insights.
+
+## Screenshot
+https://github.com/Anjana-Gadagalli/Financial-Analysis-and-Reporting-/blob/main/Financial%20Analysis%20%26%20Reporting.png
